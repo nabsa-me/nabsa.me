@@ -83,7 +83,7 @@ This organization hosts the projects, workshops and labs behind that practice. T
 
 <img alt="The product — projects, priorities, due dates and tags in one view" src="../png/02-product-en.png" width="100%" />
 
-<img alt="Why it works — organize, prioritize, flow" src="../png/03-value-en.png" width="100%" />
+<img alt="Why it works — organize, prioritize, flow" src="../png/03-features-en.png" width="100%" />
 
 <img alt="Built to scale — serverless end to end on AWS" src="../png/04-architecture-en.png" width="100%" />
 
@@ -202,7 +202,7 @@ Esta organización aloja los proyectos, workshops y labs que sostienen esa prác
 
 <img alt="El producto — proyectos, prioridades, fechas y tags en una vista" src="../png/02-product-es.png" width="100%" />
 
-<img alt="Por qué funciona — organiza, prioriza, fluye" src="../png/03-value-es.png" width="100%" />
+<img alt="Por qué funciona — organiza, prioriza, fluye" src="../png/03-features-es.png" width="100%" />
 
 <img alt="Construido para escalar — serverless de extremo a extremo en AWS" src="../png/04-architecture-es.png" width="100%" />
 
