@@ -7,6 +7,7 @@
 **Production-grade web platforms — frontend craft, serverless AWS, modular architectures.**
 
 <p>
+  <a href="https://github.com/Noabsa"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-%40Noabsa-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/noelia-abalo-sanchez/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Noelia%20Abalo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:noelia.abalo@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-noelia.abalo%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
@@ -31,9 +32,9 @@
 
 ## About nabsa.me
 
-Personal brand of Noelia Abalo — fullstack engineer building **production-grade web platforms** with a strong bias for **frontend craft, AWS serverless, and strict architectural discipline**.
+Personal brand of Noelia Abalo — [**@Noabsa**](https://github.com/Noabsa) — fullstack engineer building **production-grade web platforms** with a strong bias for **frontend craft, AWS serverless, and strict architectural discipline**.
 
-This organization hosts the projects, workshops and labs behind that practice. The repositories are currently **private**; this page documents the work they contain. Portfolio site coming soon.
+This organization hosts the projects, workshops and labs behind that practice. The repositories are currently **private**; this page documents the work they contain.
 
 **What lives here:**
 
@@ -140,9 +141,9 @@ Short, focused exercises that complement the courses:
 
 ## 📬 Contact
 
+- **GitHub** — [@Noabsa](https://github.com/Noabsa)
 - **LinkedIn** — [linkedin.com/in/noelia-abalo-sanchez](https://www.linkedin.com/in/noelia-abalo-sanchez/)
 - **Email** — [noelia.abalo@gmail.com](mailto:noelia.abalo@gmail.com)
-- **Portfolio** — *coming soon*
 
 ---
 
@@ -150,9 +151,9 @@ Short, focused exercises that complement the courses:
 
 ## Sobre nabsa.me
 
-Marca personal de Noelia Abalo — ingeniera fullstack construyendo **plataformas web listas para producción** con foco en **frontend, serverless en AWS y disciplina arquitectónica estricta**.
+Marca personal de Noelia Abalo — [**@Noabsa**](https://github.com/Noabsa) — ingeniera fullstack construyendo **plataformas web listas para producción** con foco en **frontend, serverless en AWS y disciplina arquitectónica estricta**.
 
-Esta organización aloja los proyectos, workshops y labs que sostienen esa práctica. Los repositorios son actualmente **privados**; esta página documenta el trabajo que contienen. Web portfolio pendiente de publicación.
+Esta organización aloja los proyectos, workshops y labs que sostienen esa práctica. Los repositorios son actualmente **privados**; esta página documenta el trabajo que contienen.
 
 **Lo que vive aquí:**
 
@@ -259,12 +260,12 @@ Ejercicios cortos y focalizados que complementan los cursos:
 
 ## 📬 Contacto
 
+- **GitHub** — [@Noabsa](https://github.com/Noabsa)
 - **LinkedIn** — [linkedin.com/in/noelia-abalo-sanchez](https://www.linkedin.com/in/noelia-abalo-sanchez/)
 - **Email** — [noelia.abalo@gmail.com](mailto:noelia.abalo@gmail.com)
-- **Portfolio** — *pendiente de publicación*
 
 ---
 
 <div align="center">
-<sub>Built by <a href="https://www.linkedin.com/in/noelia-abalo-sanchez/">Noelia Abalo</a> · nabsa.me</sub>
+<sub>Built by <a href="https://github.com/Noabsa">Noelia Abalo (@Noabsa)</a> · nabsa.me</sub>
 </div>
